@@ -1,0 +1,72 @@
+{
+  "features": [
+    "Inflation_Rate",
+    "Unemployment_Rate",
+    "Exports_USD_Billion",
+    "Imports_USD_Billion",
+    "FDI_USD_Billion",
+    "Industrial_Growth_Rate",
+    "Services_Growth_Rate",
+    "Agriculture_Growth_Rate",
+    "Fiscal_Deficit_PctGDP"
+  ],
+  "dropped_cols": [
+    "Population_Million",
+    "Energy_Consumption_TWh",
+    "Government_Expenditure_PctGDP",
+    "Interest_Rate",
+    "Exchange_Rate_INR_USD",
+    "Year"
+  ],
+  "best_model": "Ridge",
+  "metrics": {
+    "Ridge": {
+      "MAE": 0.4782,
+      "RMSE": 0.6005,
+      "R2": 0.4885
+    },
+    "Random Forest": {
+      "MAE": 0.4959,
+      "RMSE": 0.6238,
+      "R2": 0.4482
+    },
+    "Gradient Boosting": {
+      "MAE": 0.4895,
+      "RMSE": 0.6142,
+      "R2": 0.465
+    }
+  },
+  "feature_mins": {
+    "Inflation_Rate": 0.0,
+    "Unemployment_Rate": 2.0,
+    "Exports_USD_Billion": 50.0,
+    "Imports_USD_Billion": 80.0,
+    "FDI_USD_Billion": 5.0,
+    "Industrial_Growth_Rate": -1.68,
+    "Services_Growth_Rate": -0.83,
+    "Agriculture_Growth_Rate": -3.83,
+    "Fiscal_Deficit_PctGDP": -10.93
+  },
+  "feature_maxs": {
+    "Inflation_Rate": 13.11,
+    "Unemployment_Rate": 15.0,
+    "Exports_USD_Billion": 766.44,
+    "Imports_USD_Billion": 896.79,
+    "FDI_USD_Billion": 120.0,
+    "Industrial_Growth_Rate": 14.0,
+    "Services_Growth_Rate": 14.58,
+    "Agriculture_Growth_Rate": 10.54,
+    "Fiscal_Deficit_PctGDP": 0.38
+  },
+  "feature_means": {
+    "Inflation_Rate": 5.53,
+    "Unemployment_Rate": 6.51,
+    "Exports_USD_Billion": 351.28,
+    "Imports_USD_Billion": 421.5,
+    "FDI_USD_Billion": 45.18,
+    "Industrial_Growth_Rate": 5.8,
+    "Services_Growth_Rate": 6.98,
+    "Agriculture_Growth_Rate": 3.52,
+    "Fiscal_Deficit_PctGDP": -5.48
+  }
+}
